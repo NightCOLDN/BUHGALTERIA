@@ -1,0 +1,18 @@
+# Кэш компиляции Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Локальное виртуальное окружение
+.venv/
+venv/
+ENV/
+
+# Настройки сред разработки (IDE)
+.gigaide/
+.idea/
+.vscode/
+*.suo
+*.swp
+*.iml
